@@ -13,12 +13,12 @@ export function Section({ id, title, children }: SectionProps) {
     <section
       id={id}
       aria-labelledby={headingId}
-      className="border-t border-[#e8e8e8] py-10 sm:py-12"
+      className="border-t border-[#e5e5e5] py-7 sm:py-8 dark:border-[#2a2a2a]"
     >
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-[160px_1fr] md:gap-10">
+      <div className="grid grid-cols-1 gap-3.5 md:grid-cols-[190px_1fr] md:gap-8">
         <h2
           id={headingId}
-          className="text-[14px] font-semibold tracking-[-0.01em] text-[#222222] md:pt-0.5"
+          className="text-[17px] font-bold tracking-[-0.015em] text-[#1a1a1a] sm:text-[18px] md:pt-0.5 dark:text-[#f2f2f2]"
         >
           {title}
         </h2>

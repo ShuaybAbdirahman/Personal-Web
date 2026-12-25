@@ -95,7 +95,7 @@ export const CONTACT_ITEMS: ContactItem[] = [
   {
     platform: 'linkedin',
     label: 'LinkedIn',
-    href: 'https://so.linkedin.com/in/shuayb-abdirahman-hussein-3a74643b2',
+    href: 'https://www.linkedin.com/in/shuayb-abdirahman-hussein-3a74643b2?utm_source=share_via&utm_content=profile&utm_medium=member_android',
   },
   {
     platform: 'github',
@@ -105,6 +105,6 @@ export const CONTACT_ITEMS: ContactItem[] = [
   {
     platform: 'facebook',
     label: 'Facebook',
-    href: 'https://www.facebook.com/share/1AJa1RmKEN/',
+    href: 'https://www.facebook.com/share/1MPmYrE8sb/',
   },
 ];
